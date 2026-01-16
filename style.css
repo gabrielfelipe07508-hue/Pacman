@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+#menu {
+  text-align: center;
+}
+
+canvas {
+  background: black;
+  display: none;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+#dpad {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  text-align: center;
+}
+
+#dpad button {
+  width: 60px;
+  height: 60px;
+  margin: 4px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  font-size: 22px;
+}

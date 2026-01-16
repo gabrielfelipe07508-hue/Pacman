@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Pac-Man JS</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+
+</head>
+<body>
+
+<div id="menu">
+  <h1>PAC-MAN</h1>
+  <button onclick="startGame()">JOGAR</button>
+</div>
+
+<canvas id="game" width="480" height="480"></canvas>
+
+<audio id="eat" src="eat.mp3"></audio>
+<audio id="power" src="power.mp3"></audio>
+<audio id="death" src="death.mp3"></audio>
+
+<script src="game.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+</html>
+
